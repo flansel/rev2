@@ -1,0 +1,12 @@
+[package]
+name = "rev2"
+version = "0.1.0"
+edition = "2021"
+
+[profile.dev]
+panic = "abort"
+
+[dependencies]
+structopt = "0.3.26"
+strum = "0.27"
+strum_macros = "0.27"
